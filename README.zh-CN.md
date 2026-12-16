@@ -17,7 +17,7 @@
 ## 构建与启动
 
 ```sh
-git clone https://github.com/djfireny-netizen/id24-bridge.git
+git clone https://github.com/aitown-labs/id24-bridge.git
 cd id24-bridge
 ./build.sh
 open "build/iD24 Bridge.app"
